@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Youctionary - Support & Privacy</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --card-bg: #161b22;
+      --text: #e6edf3;
+      --text-muted: #8b949e;
+      --accent: #58a6ff;
+      --border: #30363d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card-bg: #ffffff;
+        --text: #1f2328;
+        --text-muted: #656d76;
+        --accent: #0969da;
+        --border: #d0d7de;
+      }
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      max-width: 680px;
+      width: 100%;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+    h1 {
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+    p.lead {
+      color: var(--text-muted);
+      font-size: 16px;
+      margin: 0;
+    }
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 20px;
+      margin-top: 0;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-size: 16px;
+      margin-top: 16px;
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    ol, ul {
+      padding-left: 20px;
+      color: var(--text-muted);
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .contact-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff !important;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: 500;
+      margin-top: 10px;
+      text-decoration: none;
+    }
+    .footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Youctionary</h1>
+      <p class="lead">AI YouTube Subtitle Translator & Spaced Repetition Vocabulary</p>
+    </header>
+
+    <div class="card" id="support">
+      <h2>App Support</h2>
+      <p>Need help or have questions about Youctionary? We're here to assist you.</p>
+      <p><strong>Contact Email:</strong> <a href="mailto:aikb2b@gmail.com">aikb2b@gmail.com</a></p>
+      <a href="mailto:aikb2b@gmail.com" class="contact-btn">Email Support</a>
+
+      <h3>Frequently Asked Questions</h3>
+      <p><strong>How to enable the Safari extension?</strong></p>
+      <ul>
+        <li><strong>iPhone / iPad:</strong> Settings &rarr; Safari &rarr; Extensions &rarr; Youctionary (turn On and allow permissions for youtube.com).</li>
+        <li><strong>Mac:</strong> Safari Settings &rarr; Extensions &rarr; check Youctionary.</li>
+      </ul>
+
+      <p><strong>How to cancel a subscription?</strong></p>
+      <p>All subscriptions are handled securely by Apple. Go to Settings on your device &rarr; tap your Apple ID &rarr; Subscriptions &rarr; Youctionary &rarr; Cancel Subscription.</p>
+    </div>
+
+    <div class="card" id="privacy">
+      <h2>Privacy Policy</h2>
+      <p><strong>Last updated:</strong> October 10, 2026</p>
+      <p>Your privacy is our core priority:</p>
+      <ul>
+        <li><strong>No accounts:</strong> You do not need to register or provide any personal information to use Youctionary.</li>
+        <li><strong>Private iCloud Sync:</strong> Your saved words and learning stages are stored locally on your device and privately synced through Apple CloudKit (accessible only with your personal Apple ID). We cannot access your vocabulary.</li>
+        <li><strong>AI Subtitle Translation:</strong> Selected subtitle words and sentence context are processed securely in real-time solely to return the instant translation. No browsing history or watch logs are tracked or stored.</li>
+        <li><strong>Zero Trackers:</strong> No advertising frameworks, third-party analytics, or data brokers are integrated.</li>
+      </ul>
+      <p>For inquiries regarding privacy, please contact <a href="mailto:aikb2b@gmail.com">aikb2b@gmail.com</a>.</p>
+    </div>
+
+    <div class="footer">
+      &copy; 2026 Youctionary. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
